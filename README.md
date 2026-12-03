@@ -66,9 +66,9 @@ Sources:
 ### `local_universe_sample.csv`
 
 - Source: The local eligible universe (fund.universe.classify, task 1.14) on 10 days, from Massive prices and SEC EDGAR
-- Built on: 2026-11-30, with `uv run python -m fund.tools.qc_data build local_universe_sample.csv`
+- Built on: 2026-12-03, with `uv run python -m fund.tools.qc_data build local_universe_sample.csv`
 - Columns: date, ticker, cik
-- Rows: 20,286
+- Rows: 20,178
 
 ### `periodic_filings_1991_1995.csv`
 
@@ -138,7 +138,7 @@ Sources:
 - Source: SEC EDGAR quarterly form indexes: company name at the first filing that used it, by filing date
 - Built on: 2026-12-03, with `uv run python -m fund.tools.qc_data build sec_names.csv`
 - Columns: cik, from_date, name
-- Rows: 78,187
+- Rows: 78,299
 
 ### `sic_history.csv`
 

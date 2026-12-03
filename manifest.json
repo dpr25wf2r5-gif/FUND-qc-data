@@ -111,17 +111,17 @@
   "sha256": "e5757ada9f131323e3031d4d32f8fef643b100797e302900514fbd40c692e3a6"
  },
  "local_universe_sample.csv": {
-  "built_on": "2026-11-30",
-  "bytes": 465168,
+  "built_on": "2026-12-03",
+  "source": "The local eligible universe (fund.universe.classify, task 1.14) on 10 days, from Massive prices and SEC EDGAR",
+  "command": "uv run python -m fund.tools.qc_data build local_universe_sample.csv",
+  "rows": 20178,
   "columns": [
    "date",
    "ticker",
    "cik"
   ],
-  "command": "uv run python -m fund.tools.qc_data build local_universe_sample.csv",
-  "rows": 20286,
-  "sha256": "f19a9ca6daf4e02595b4c6e7d129b2b4cb805a1a860d3d0e98126a4ea43e10a4",
-  "source": "The local eligible universe (fund.universe.classify, task 1.14) on 10 days, from Massive prices and SEC EDGAR"
+  "bytes": 462668,
+  "sha256": "d47c63e9120a5457656529c3fde3db65dd6e79cce1dc6593000951c25155ce28"
  },
  "periodic_filings_1991_1995.csv": {
   "built_on": "2026-11-30",
@@ -269,14 +269,14 @@
   "built_on": "2026-12-03",
   "source": "SEC EDGAR quarterly form indexes: company name at the first filing that used it, by filing date",
   "command": "uv run python -m fund.tools.qc_data build sec_names.csv",
-  "rows": 78187,
+  "rows": 78299,
   "columns": [
    "cik",
    "from_date",
    "name"
   ],
-  "bytes": 3621541,
-  "sha256": "e5651c071a3aaf456005d11c75f42f1be4eebc06e6823c568ef22baa3a08d328"
+  "bytes": 3626772,
+  "sha256": "d55c37a825cb48176b71ea1f7e9e79177f013ff9a5102a27fc52c70e02a8ca1e"
  },
  "sic_history.csv": {
   "built_on": "2026-11-30",
