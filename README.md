@@ -126,6 +126,13 @@ Sources:
 - Columns: cik, ticker, period_start, period_end, value, concept, derived, filed, available_from, first_value, first_filed, first_available_from
 - Rows: 2,766
 
+### `sec_names.csv`
+
+- Source: SEC EDGAR quarterly form indexes: company name at the first filing that used it, by filing date
+- Built on: 2026-12-03, with `uv run python -m fund.tools.qc_data build sec_names.csv`
+- Columns: cik, from_date, name
+- Rows: 78,187
+
 ### `sic_history.csv`
 
 - Source: SEC EDGAR filing headers (<accession>.hdr.sgml, ASSIGNED-SIC). Built by fund.data.edgar_sic_history
