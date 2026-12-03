@@ -56,6 +56,13 @@ Sources:
 - Columns: cik, from_date, to_date, status
 - Rows: 47,049
 
+### `fund_filings.csv`
+
+- Source: SEC EDGAR quarterly form indexes: filing dates of N-CSR, N-CSRS, N-Q, NPORT-P, N-CEN and N-30D
+- Built on: 2026-12-03, with `uv run python -m fund.tools.qc_data build fund_filings.csv`
+- Columns: cik, filed
+- Rows: 374,308
+
 ### `local_universe_sample.csv`
 
 - Source: The local eligible universe (fund.universe.classify, task 1.14) on 10 days, from Massive prices and SEC EDGAR

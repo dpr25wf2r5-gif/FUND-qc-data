@@ -98,6 +98,18 @@
   "sha256": "157db264ad482271f32d6b2a39571b4002a1a4791ea06357a130a01cd1af6bad",
   "source": "SEC EDGAR quarterly form indexes (full-index form.idx), 1996 to the build date. Built by fund.data.edgar_full_index"
  },
+ "fund_filings.csv": {
+  "built_on": "2026-12-03",
+  "source": "SEC EDGAR quarterly form indexes: filing dates of N-CSR, N-CSRS, N-Q, NPORT-P, N-CEN and N-30D",
+  "command": "uv run python -m fund.tools.qc_data build fund_filings.csv",
+  "rows": 374308,
+  "columns": [
+   "cik",
+   "filed"
+  ],
+  "bytes": 6878112,
+  "sha256": "e5757ada9f131323e3031d4d32f8fef643b100797e302900514fbd40c692e3a6"
+ },
  "local_universe_sample.csv": {
   "built_on": "2026-11-30",
   "bytes": 465168,
