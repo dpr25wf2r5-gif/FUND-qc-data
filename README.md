@@ -14,40 +14,96 @@ Sources:
 
 ## Files
 
+### `earnings_events_1991_1995.csv`
+
+- Source: SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history
+- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build earnings_events`
+- Columns: cik, reaction_day, kind, source, period_end
+- Rows: 24,313
+
+### `earnings_events_1996_2000.csv`
+
+- Source: SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history
+- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build earnings_events`
+- Columns: cik, reaction_day, kind, source, period_end
+- Rows: 187,357
+
+### `earnings_events_2001_2005.csv`
+
+- Source: SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history
+- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build earnings_events`
+- Columns: cik, reaction_day, kind, source, period_end
+- Rows: 158,248
+
+### `earnings_events_2006_2010.csv`
+
+- Source: SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history
+- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build earnings_events`
+- Columns: cik, reaction_day, kind, source, period_end
+- Rows: 166,762
+
+### `earnings_events_2011_2015.csv`
+
+- Source: SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history
+- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build earnings_events`
+- Columns: cik, reaction_day, kind, source, period_end
+- Rows: 159,676
+
+### `earnings_events_2016_2020.csv`
+
+- Source: SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history
+- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build earnings_events`
+- Columns: cik, reaction_day, kind, source, period_end
+- Rows: 131,801
+
+### `earnings_events_2021_2025.csv`
+
+- Source: SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history
+- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build earnings_events`
+- Columns: cik, reaction_day, kind, source, period_end
+- Rows: 131,284
+
+### `earnings_events_2026_2030.csv`
+
+- Source: SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history
+- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build earnings_events`
+- Columns: cik, reaction_day, kind, source, period_end
+- Rows: 23,633
+
 ### `edgar_fundamentals_2006_2010.csv`
 
 - Source: SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history
-- Built on: 2026-12-03, with `uv run python -m fund.tools.qc_data build edgar_fundamentals`
+- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build edgar_fundamentals`
 - Columns: cik, metric, concept_rank, period_start, period_end, value, available_from
 - Rows: 100,089
 
 ### `edgar_fundamentals_2011_2015.csv`
 
 - Source: SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history
-- Built on: 2026-12-03, with `uv run python -m fund.tools.qc_data build edgar_fundamentals`
+- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build edgar_fundamentals`
 - Columns: cik, metric, concept_rank, period_start, period_end, value, available_from
-- Rows: 575,627
+- Rows: 575,636
 
 ### `edgar_fundamentals_2016_2020.csv`
 
 - Source: SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history
-- Built on: 2026-12-03, with `uv run python -m fund.tools.qc_data build edgar_fundamentals`
+- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build edgar_fundamentals`
 - Columns: cik, metric, concept_rank, period_start, period_end, value, available_from
-- Rows: 535,387
+- Rows: 535,389
 
 ### `edgar_fundamentals_2021_2025.csv`
 
 - Source: SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history
-- Built on: 2026-12-03, with `uv run python -m fund.tools.qc_data build edgar_fundamentals`
+- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build edgar_fundamentals`
 - Columns: cik, metric, concept_rank, period_start, period_end, value, available_from
-- Rows: 503,443
+- Rows: 503,444
 
 ### `edgar_fundamentals_2026_2030.csv`
 
 - Source: SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history
-- Built on: 2026-12-03, with `uv run python -m fund.tools.qc_data build edgar_fundamentals`
+- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build edgar_fundamentals`
 - Columns: cik, metric, concept_rank, period_start, period_end, value, available_from
-- Rows: 60,061
+- Rows: 60,184
 
 ### `filer_history.csv`
 

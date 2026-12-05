@@ -1,6 +1,126 @@
 {
+ "earnings_events_1991_1995.csv": {
+  "built_on": "2026-12-05",
+  "source": "SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history",
+  "command": "uv run python -m fund.tools.qc_data build earnings_events",
+  "rows": 24313,
+  "columns": [
+   "cik",
+   "reaction_day",
+   "kind",
+   "source",
+   "period_end"
+  ],
+  "bytes": 1010413,
+  "sha256": "cc2e893d09e9e625041de494991a08dc9a91f097ad388385c908c67b9adea49e"
+ },
+ "earnings_events_1996_2000.csv": {
+  "built_on": "2026-12-05",
+  "source": "SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history",
+  "command": "uv run python -m fund.tools.qc_data build earnings_events",
+  "rows": 187357,
+  "columns": [
+   "cik",
+   "reaction_day",
+   "kind",
+   "source",
+   "period_end"
+  ],
+  "bytes": 7871957,
+  "sha256": "2f78237eb44d6a35ad1ffd49d95a7a0ebb5b206db0747772594d4576dc44e8d5"
+ },
+ "earnings_events_2001_2005.csv": {
+  "built_on": "2026-12-05",
+  "source": "SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history",
+  "command": "uv run python -m fund.tools.qc_data build earnings_events",
+  "rows": 158248,
+  "columns": [
+   "cik",
+   "reaction_day",
+   "kind",
+   "source",
+   "period_end"
+  ],
+  "bytes": 6640203,
+  "sha256": "6963bee207ab65fc73a24fa2ed788a979185ae8ca3bb93b17b482d2b6d7914fd"
+ },
+ "earnings_events_2006_2010.csv": {
+  "built_on": "2026-12-05",
+  "source": "SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history",
+  "command": "uv run python -m fund.tools.qc_data build earnings_events",
+  "rows": 166762,
+  "columns": [
+   "cik",
+   "reaction_day",
+   "kind",
+   "source",
+   "period_end"
+  ],
+  "bytes": 6990761,
+  "sha256": "220f93e2876591788d2b8a45d30d5f972ba48b86e0e411f53abc708e9ac8e84a"
+ },
+ "earnings_events_2011_2015.csv": {
+  "built_on": "2026-12-05",
+  "source": "SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history",
+  "command": "uv run python -m fund.tools.qc_data build earnings_events",
+  "rows": 159676,
+  "columns": [
+   "cik",
+   "reaction_day",
+   "kind",
+   "source",
+   "period_end"
+  ],
+  "bytes": 6712705,
+  "sha256": "f7c22e4907ca0bda1ea398df2beeaa56e73023223f00fdaa8a367a2b5c0ed02a"
+ },
+ "earnings_events_2016_2020.csv": {
+  "built_on": "2026-12-05",
+  "source": "SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history",
+  "command": "uv run python -m fund.tools.qc_data build earnings_events",
+  "rows": 131801,
+  "columns": [
+   "cik",
+   "reaction_day",
+   "kind",
+   "source",
+   "period_end"
+  ],
+  "bytes": 5535250,
+  "sha256": "8640491ee9bc889c5916291167dffb3375dee864ca5918f855d93a3fc86ac060"
+ },
+ "earnings_events_2021_2025.csv": {
+  "built_on": "2026-12-05",
+  "source": "SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history",
+  "command": "uv run python -m fund.tools.qc_data build earnings_events",
+  "rows": 131284,
+  "columns": [
+   "cik",
+   "reaction_day",
+   "kind",
+   "source",
+   "period_end"
+  ],
+  "bytes": 5519669,
+  "sha256": "04d86a969eaf7d01f00d63fb0423a72e97ce080c8e97732c183fe30b322a16c5"
+ },
+ "earnings_events_2026_2030.csv": {
+  "built_on": "2026-12-05",
+  "source": "SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history",
+  "command": "uv run python -m fund.tools.qc_data build earnings_events",
+  "rows": 23633,
+  "columns": [
+   "cik",
+   "reaction_day",
+   "kind",
+   "source",
+   "period_end"
+  ],
+  "bytes": 993390,
+  "sha256": "8d09537a405805934c6b86436a1ff9c318cc371c3402983effc1f662feb35a12"
+ },
  "edgar_fundamentals_2006_2010.csv": {
-  "built_on": "2026-12-03",
+  "built_on": "2026-12-05",
   "source": "SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history",
   "command": "uv run python -m fund.tools.qc_data build edgar_fundamentals",
   "rows": 100089,
@@ -17,10 +137,10 @@
   "sha256": "14cb72f8e4568122208778c707f45fdeceff97fb91f717e697b6b1de71eeca74"
  },
  "edgar_fundamentals_2011_2015.csv": {
-  "built_on": "2026-12-03",
+  "built_on": "2026-12-05",
   "source": "SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history",
   "command": "uv run python -m fund.tools.qc_data build edgar_fundamentals",
-  "rows": 575627,
+  "rows": 575636,
   "columns": [
    "cik",
    "metric",
@@ -30,14 +150,14 @@
    "value",
    "available_from"
   ],
-  "bytes": 33686953,
-  "sha256": "2f7751f2ebb8d38652fa5ca387fa29febc69412969b8043b461e8cc4e45b7ecf"
+  "bytes": 33687480,
+  "sha256": "775e3a47fd17edc57975e7a991638b61b49fc7c4d4c0380201806f716e6f1edc"
  },
  "edgar_fundamentals_2016_2020.csv": {
-  "built_on": "2026-12-03",
+  "built_on": "2026-12-05",
   "source": "SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history",
   "command": "uv run python -m fund.tools.qc_data build edgar_fundamentals",
-  "rows": 535387,
+  "rows": 535389,
   "columns": [
    "cik",
    "metric",
@@ -47,14 +167,14 @@
    "value",
    "available_from"
   ],
-  "bytes": 31046735,
-  "sha256": "2d66cdf098d636ef2a105cc67674304af513a2ab79b9e5e308833b43d8bc3c89"
+  "bytes": 31046854,
+  "sha256": "e5a926cdcec7e664b2f0c241fcd7a9e6020787585562b71f072de5eea8d104b6"
  },
  "edgar_fundamentals_2021_2025.csv": {
-  "built_on": "2026-12-03",
+  "built_on": "2026-12-05",
   "source": "SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history",
   "command": "uv run python -m fund.tools.qc_data build edgar_fundamentals",
-  "rows": 503443,
+  "rows": 503444,
   "columns": [
    "cik",
    "metric",
@@ -64,14 +184,14 @@
    "value",
    "available_from"
   ],
-  "bytes": 28612335,
-  "sha256": "f11b079f2706b7812ce9098b033ad2376ab7b68961d4094a894d6371d3e81cc7"
+  "bytes": 28612392,
+  "sha256": "01f293fae4e32b4ad1235eefee3840c5b874891449df187b2de1d1b99d7aa355"
  },
  "edgar_fundamentals_2026_2030.csv": {
-  "built_on": "2026-12-03",
+  "built_on": "2026-12-05",
   "source": "SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history",
   "command": "uv run python -m fund.tools.qc_data build edgar_fundamentals",
-  "rows": 60061,
+  "rows": 60184,
   "columns": [
    "cik",
    "metric",
@@ -81,8 +201,8 @@
    "value",
    "available_from"
   ],
-  "bytes": 3409376,
-  "sha256": "b561b923aac47197aaefa311c677f484f729fabd926023bc1b2d06368acc754f"
+  "bytes": 3416442,
+  "sha256": "cd30b592254f9b11e17bdb8885d4035a6368867f276bb9ac7dadcc5bf8f69d08"
  },
  "filer_history.csv": {
   "built_on": "2026-11-30",
