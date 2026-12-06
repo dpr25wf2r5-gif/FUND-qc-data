@@ -1,9 +1,9 @@
 {
  "earnings_events_1991_1995.csv": {
-  "built_on": "2026-12-05",
+  "built_on": "2026-12-06",
   "source": "SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history",
   "command": "uv run python -m fund.tools.qc_data build earnings_events",
-  "rows": 24313,
+  "rows": 25677,
   "columns": [
    "cik",
    "reaction_day",
@@ -11,14 +11,14 @@
    "source",
    "period_end"
   ],
-  "bytes": 1010413,
-  "sha256": "cc2e893d09e9e625041de494991a08dc9a91f097ad388385c908c67b9adea49e"
+  "bytes": 1067419,
+  "sha256": "6f12392266a9cdbbf475ece2c839febdd4421ac7b5bb08701c05c962ccd79dd8"
  },
  "earnings_events_1996_2000.csv": {
-  "built_on": "2026-12-05",
+  "built_on": "2026-12-06",
   "source": "SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history",
   "command": "uv run python -m fund.tools.qc_data build earnings_events",
-  "rows": 187357,
+  "rows": 238015,
   "columns": [
    "cik",
    "reaction_day",
@@ -26,14 +26,14 @@
    "source",
    "period_end"
   ],
-  "bytes": 7871957,
-  "sha256": "2f78237eb44d6a35ad1ffd49d95a7a0ebb5b206db0747772594d4576dc44e8d5"
+  "bytes": 10011149,
+  "sha256": "8ab6ecf2bd99cba116fef556b3a32f757bc2cb2117dcdc4a4ef3f50b044035a3"
  },
  "earnings_events_2001_2005.csv": {
-  "built_on": "2026-12-05",
+  "built_on": "2026-12-06",
   "source": "SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history",
   "command": "uv run python -m fund.tools.qc_data build earnings_events",
-  "rows": 158248,
+  "rows": 229227,
   "columns": [
    "cik",
    "reaction_day",
@@ -41,14 +41,14 @@
    "source",
    "period_end"
   ],
-  "bytes": 6640203,
-  "sha256": "6963bee207ab65fc73a24fa2ed788a979185ae8ca3bb93b17b482d2b6d7914fd"
+  "bytes": 9659743,
+  "sha256": "0c41d96aa04ea5ea9d0b55cb247978d4d42ce1ec1921b547e41ee9ce17802c01"
  },
  "earnings_events_2006_2010.csv": {
-  "built_on": "2026-12-05",
+  "built_on": "2026-12-06",
   "source": "SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history",
   "command": "uv run python -m fund.tools.qc_data build earnings_events",
-  "rows": 166762,
+  "rows": 200692,
   "columns": [
    "cik",
    "reaction_day",
@@ -56,14 +56,14 @@
    "source",
    "period_end"
   ],
-  "bytes": 6990761,
-  "sha256": "220f93e2876591788d2b8a45d30d5f972ba48b86e0e411f53abc708e9ac8e84a"
+  "bytes": 8436082,
+  "sha256": "d1fc635d813884ca808289e097ce48a300890900f9f0c160691a9d12554385d7"
  },
  "earnings_events_2011_2015.csv": {
-  "built_on": "2026-12-05",
+  "built_on": "2026-12-06",
   "source": "SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history",
   "command": "uv run python -m fund.tools.qc_data build earnings_events",
-  "rows": 159676,
+  "rows": 159677,
   "columns": [
    "cik",
    "reaction_day",
@@ -71,11 +71,11 @@
    "source",
    "period_end"
   ],
-  "bytes": 6712705,
-  "sha256": "f7c22e4907ca0bda1ea398df2beeaa56e73023223f00fdaa8a367a2b5c0ed02a"
+  "bytes": 6712741,
+  "sha256": "0e970966ebe01e305ace62a32e103f43301cac4bb040e72771f84326f36c5966"
  },
  "earnings_events_2016_2020.csv": {
-  "built_on": "2026-12-05",
+  "built_on": "2026-12-06",
   "source": "SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history",
   "command": "uv run python -m fund.tools.qc_data build earnings_events",
   "rows": 131801,
@@ -90,7 +90,7 @@
   "sha256": "8640491ee9bc889c5916291167dffb3375dee864ca5918f855d93a3fc86ac060"
  },
  "earnings_events_2021_2025.csv": {
-  "built_on": "2026-12-05",
+  "built_on": "2026-12-06",
   "source": "SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history",
   "command": "uv run python -m fund.tools.qc_data build earnings_events",
   "rows": 131284,
@@ -105,10 +105,10 @@
   "sha256": "04d86a969eaf7d01f00d63fb0423a72e97ce080c8e97732c183fe30b322a16c5"
  },
  "earnings_events_2026_2030.csv": {
-  "built_on": "2026-12-05",
+  "built_on": "2026-12-06",
   "source": "SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history",
   "command": "uv run python -m fund.tools.qc_data build earnings_events",
-  "rows": 23633,
+  "rows": 23645,
   "columns": [
    "cik",
    "reaction_day",
@@ -116,8 +116,8 @@
    "source",
    "period_end"
   ],
-  "bytes": 993390,
-  "sha256": "8d09537a405805934c6b86436a1ff9c318cc371c3402983effc1f662feb35a12"
+  "bytes": 993900,
+  "sha256": "2b5b42026d4cb3e65d0d13b5cb9654bc1259550e749d7e546444cd531ca98dfa"
  },
  "edgar_fundamentals_2006_2010.csv": {
   "built_on": "2026-12-05",
@@ -205,21 +205,21 @@
   "sha256": "cd30b592254f9b11e17bdb8885d4035a6368867f276bb9ac7dadcc5bf8f69d08"
  },
  "filer_history.csv": {
-  "built_on": "2026-11-30",
-  "bytes": 1350969,
+  "built_on": "2026-12-06",
+  "source": "SEC EDGAR quarterly form indexes (full-index form.idx), 1996 to the build date. Built by fund.data.edgar_full_index",
+  "command": "uv run python -m fund.tools.qc_data build filer_history.csv",
+  "rows": 50501,
   "columns": [
    "cik",
    "from_date",
    "to_date",
    "status"
   ],
-  "command": "uv run python -m fund.tools.qc_data build filer_history.csv",
-  "rows": 47049,
-  "sha256": "157db264ad482271f32d6b2a39571b4002a1a4791ea06357a130a01cd1af6bad",
-  "source": "SEC EDGAR quarterly form indexes (full-index form.idx), 1996 to the build date. Built by fund.data.edgar_full_index"
+  "bytes": 1450740,
+  "sha256": "21f8c6a0fd78eb0f77f8bec88355400bbdada6ed75b066dd58a46f9e36ef3157"
  },
  "fund_filings.csv": {
-  "built_on": "2026-12-03",
+  "built_on": "2026-12-06",
   "source": "SEC EDGAR quarterly form indexes: filing dates of N-CSR, N-CSRS, N-Q, NPORT-P, N-CEN and N-30D",
   "command": "uv run python -m fund.tools.qc_data build fund_filings.csv",
   "rows": 374308,
@@ -244,8 +244,10 @@
   "sha256": "d47c63e9120a5457656529c3fde3db65dd6e79cce1dc6593000951c25155ce28"
  },
  "periodic_filings_1991_1995.csv": {
-  "built_on": "2026-11-30",
-  "bytes": 1259572,
+  "built_on": "2026-12-06",
+  "source": "SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date",
+  "command": "uv run python -m fund.tools.qc_data build periodic_filings",
+  "rows": 29676,
   "columns": [
    "cik",
    "form",
@@ -253,14 +255,14 @@
    "filed",
    "available_from"
   ],
-  "command": "uv run python -m fund.tools.qc_data build periodic_filings",
-  "rows": 28022,
-  "sha256": "6f96fc11dd61436d0da387b87316fb45fa4a49173d040d15a687cc27a22f2fab",
-  "source": "SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date"
+  "bytes": 1337403,
+  "sha256": "5c947087ab8bb6dae9dab21c3c0af378385a05fd99771e9a8c770b1311276348"
  },
  "periodic_filings_1996_2000.csv": {
-  "built_on": "2026-11-30",
-  "bytes": 9572464,
+  "built_on": "2026-12-06",
+  "source": "SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date",
+  "command": "uv run python -m fund.tools.qc_data build periodic_filings",
+  "rows": 272054,
   "columns": [
    "cik",
    "form",
@@ -268,14 +270,14 @@
    "filed",
    "available_from"
   ],
-  "command": "uv run python -m fund.tools.qc_data build periodic_filings",
-  "rows": 210452,
-  "sha256": "38c33e9bbd71d47fd2ad764a14d6cbb64540d3100f79c1cf9e4146058db23624",
-  "source": "SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date"
+  "bytes": 12504604,
+  "sha256": "8cfe766f2682ec17ee4697945e5aed8999d123d1d74ea53c6c8dd59c1a34fc12"
  },
  "periodic_filings_2001_2005.csv": {
-  "built_on": "2026-11-30",
-  "bytes": 8355854,
+  "built_on": "2026-12-06",
+  "source": "SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date",
+  "command": "uv run python -m fund.tools.qc_data build periodic_filings",
+  "rows": 268123,
   "columns": [
    "cik",
    "form",
@@ -283,14 +285,14 @@
    "filed",
    "available_from"
   ],
-  "command": "uv run python -m fund.tools.qc_data build periodic_filings",
-  "rows": 183382,
-  "sha256": "05ccd639baa0bf80211a1ca89cd874c850e222411700ed64b40d75129a23c8a0",
-  "source": "SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date"
+  "bytes": 12415190,
+  "sha256": "44423919be3f34d13449adbb96e3d49a270210efc3bb9a39c03fc3a263df56c9"
  },
  "periodic_filings_2006_2010.csv": {
-  "built_on": "2026-11-30",
-  "bytes": 8706048,
+  "built_on": "2026-12-06",
+  "source": "SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date",
+  "command": "uv run python -m fund.tools.qc_data build periodic_filings",
+  "rows": 232741,
   "columns": [
    "cik",
    "form",
@@ -298,59 +300,44 @@
    "filed",
    "available_from"
   ],
-  "command": "uv run python -m fund.tools.qc_data build periodic_filings",
-  "rows": 190649,
-  "sha256": "78504928f2e5fdfc272ff20c1992588a6beb28cc49839917ef11e9a3aba15e7b",
-  "source": "SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date"
+  "bytes": 10728951,
+  "sha256": "8aa653e1d8a075c0ae7085af12843eb97e91dd0d3d6668b1a2fef83faafaf6cd"
  },
  "periodic_filings_2011_2015.csv": {
-  "built_on": "2026-11-30",
-  "bytes": 8443030,
-  "columns": [
-   "cik",
-   "form",
-   "period_end",
-   "filed",
-   "available_from"
-  ],
+  "built_on": "2026-12-06",
+  "source": "SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date",
   "command": "uv run python -m fund.tools.qc_data build periodic_filings",
   "rows": 184350,
-  "sha256": "464cf71c526f04fb2fbb65445abdbd1774585de4dbcb804159050707d22cab39",
-  "source": "SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date"
+  "columns": [
+   "cik",
+   "form",
+   "period_end",
+   "filed",
+   "available_from"
+  ],
+  "bytes": 8443030,
+  "sha256": "464cf71c526f04fb2fbb65445abdbd1774585de4dbcb804159050707d22cab39"
  },
  "periodic_filings_2016_2020.csv": {
-  "built_on": "2026-11-30",
-  "bytes": 6631670,
-  "columns": [
-   "cik",
-   "form",
-   "period_end",
-   "filed",
-   "available_from"
-  ],
+  "built_on": "2026-12-06",
+  "source": "SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date",
   "command": "uv run python -m fund.tools.qc_data build periodic_filings",
   "rows": 144996,
-  "sha256": "ab3411ab3d1483b62544cb018bb8387a3d427fc71c3fed19aae69dc41c41ca70",
-  "source": "SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date"
+  "columns": [
+   "cik",
+   "form",
+   "period_end",
+   "filed",
+   "available_from"
+  ],
+  "bytes": 6631670,
+  "sha256": "ab3411ab3d1483b62544cb018bb8387a3d427fc71c3fed19aae69dc41c41ca70"
  },
  "periodic_filings_2021_2025.csv": {
-  "built_on": "2026-11-30",
-  "bytes": 6623558,
-  "columns": [
-   "cik",
-   "form",
-   "period_end",
-   "filed",
-   "available_from"
-  ],
+  "built_on": "2026-12-06",
+  "source": "SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date",
   "command": "uv run python -m fund.tools.qc_data build periodic_filings",
   "rows": 144643,
-  "sha256": "1d88cdb527d9f50fbb7e56205ef1fd9e03afaecb54fdc9fd5e34f87923f96670",
-  "source": "SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date"
- },
- "periodic_filings_2026_2030.csv": {
-  "built_on": "2026-11-30",
-  "bytes": 1179977,
   "columns": [
    "cik",
    "form",
@@ -358,10 +345,23 @@
    "filed",
    "available_from"
   ],
+  "bytes": 6623558,
+  "sha256": "1d88cdb527d9f50fbb7e56205ef1fd9e03afaecb54fdc9fd5e34f87923f96670"
+ },
+ "periodic_filings_2026_2030.csv": {
+  "built_on": "2026-12-06",
+  "source": "SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date",
   "command": "uv run python -m fund.tools.qc_data build periodic_filings",
-  "rows": 25779,
-  "sha256": "c435bbfda392808fdd1bec0d4c662dd42c573212a1c61bcd50bf23a21aa046e6",
-  "source": "SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date"
+  "rows": 25792,
+  "columns": [
+   "cik",
+   "form",
+   "period_end",
+   "filed",
+   "available_from"
+  ],
+  "bytes": 1180575,
+  "sha256": "da4aa5ba9eb44843cc688c7fa0dd8cdcf43695e68b3ec5912359f79aab3154ed"
  },
  "revenue_overlap_sample.csv": {
   "built_on": "2026-11-30",
@@ -386,7 +386,7 @@
   "source": "SEC EDGAR companyfacts and XBRL instance files: quarterly revenue of 50 random companies, 2010 to 2026-08, as in fund.data.fundamentals.revenue_quarters"
  },
  "sec_names.csv": {
-  "built_on": "2026-12-03",
+  "built_on": "2026-12-06",
   "source": "SEC EDGAR quarterly form indexes: company name at the first filing that used it, by filing date",
   "command": "uv run python -m fund.tools.qc_data build sec_names.csv",
   "rows": 78299,
@@ -399,16 +399,16 @@
   "sha256": "d55c37a825cb48176b71ea1f7e9e79177f013ff9a5102a27fc52c70e02a8ca1e"
  },
  "sic_history.csv": {
-  "built_on": "2026-11-30",
-  "bytes": 856561,
+  "built_on": "2026-12-06",
+  "source": "SEC EDGAR filing headers (<accession>.hdr.sgml, ASSIGNED-SIC). Built by fund.data.edgar_sic_history",
+  "command": "uv run python -m fund.tools.qc_data build sic_history.csv",
+  "rows": 42551,
   "columns": [
    "cik",
    "from_date",
    "sic"
   ],
-  "command": "uv run python -m fund.tools.qc_data build sic_history.csv",
-  "rows": 36403,
-  "sha256": "7295b45b03b20044e5ac95639ca4868f4f430295f7c783bad4cd2cce16686ffa",
-  "source": "SEC EDGAR filing headers (<accession>.hdr.sgml, ASSIGNED-SIC). Built by fund.data.edgar_sic_history"
+  "bytes": 1001897,
+  "sha256": "4fb79d1fe23a83b41e9346461813dc22468d40539cdd7b023a9ef0339167fbc4"
  }
 }

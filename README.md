@@ -17,58 +17,58 @@ Sources:
 ### `earnings_events_1991_1995.csv`
 
 - Source: SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history
-- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build earnings_events`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build earnings_events`
 - Columns: cik, reaction_day, kind, source, period_end
-- Rows: 24,313
+- Rows: 25,677
 
 ### `earnings_events_1996_2000.csv`
 
 - Source: SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history
-- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build earnings_events`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build earnings_events`
 - Columns: cik, reaction_day, kind, source, period_end
-- Rows: 187,357
+- Rows: 238,015
 
 ### `earnings_events_2001_2005.csv`
 
 - Source: SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history
-- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build earnings_events`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build earnings_events`
 - Columns: cik, reaction_day, kind, source, period_end
-- Rows: 158,248
+- Rows: 229,227
 
 ### `earnings_events_2006_2010.csv`
 
 - Source: SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history
-- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build earnings_events`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build earnings_events`
 - Columns: cik, reaction_day, kind, source, period_end
-- Rows: 166,762
+- Rows: 200,692
 
 ### `earnings_events_2011_2015.csv`
 
 - Source: SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history
-- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build earnings_events`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build earnings_events`
 - Columns: cik, reaction_day, kind, source, period_end
-- Rows: 159,676
+- Rows: 159,677
 
 ### `earnings_events_2016_2020.csv`
 
 - Source: SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history
-- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build earnings_events`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build earnings_events`
 - Columns: cik, reaction_day, kind, source, period_end
 - Rows: 131,801
 
 ### `earnings_events_2021_2025.csv`
 
 - Source: SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history
-- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build earnings_events`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build earnings_events`
 - Columns: cik, reaction_day, kind, source, period_end
 - Rows: 131,284
 
 ### `earnings_events_2026_2030.csv`
 
 - Source: SEC EDGAR submissions: earnings events classified as in fund.data.earnings (task 1.15). 8-K with item 2.02 (item 12 before August 2004), or the periodic report itself, with the reaction day. Only regular and provisional. Built by fund.data.earnings_history
-- Built on: 2026-12-05, with `uv run python -m fund.tools.qc_data build earnings_events`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build earnings_events`
 - Columns: cik, reaction_day, kind, source, period_end
-- Rows: 23,633
+- Rows: 23,645
 
 ### `edgar_fundamentals_2006_2010.csv`
 
@@ -108,14 +108,14 @@ Sources:
 ### `filer_history.csv`
 
 - Source: SEC EDGAR quarterly form indexes (full-index form.idx), 1996 to the build date. Built by fund.data.edgar_full_index
-- Built on: 2026-11-30, with `uv run python -m fund.tools.qc_data build filer_history.csv`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build filer_history.csv`
 - Columns: cik, from_date, to_date, status
-- Rows: 47,049
+- Rows: 50,501
 
 ### `fund_filings.csv`
 
 - Source: SEC EDGAR quarterly form indexes: filing dates of N-CSR, N-CSRS, N-Q, NPORT-P, N-CEN and N-30D
-- Built on: 2026-12-03, with `uv run python -m fund.tools.qc_data build fund_filings.csv`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build fund_filings.csv`
 - Columns: cik, filed
 - Rows: 374,308
 
@@ -129,58 +129,58 @@ Sources:
 ### `periodic_filings_1991_1995.csv`
 
 - Source: SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date
-- Built on: 2026-11-30, with `uv run python -m fund.tools.qc_data build periodic_filings`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build periodic_filings`
 - Columns: cik, form, period_end, filed, available_from
-- Rows: 28,022
+- Rows: 29,676
 
 ### `periodic_filings_1996_2000.csv`
 
 - Source: SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date
-- Built on: 2026-11-30, with `uv run python -m fund.tools.qc_data build periodic_filings`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build periodic_filings`
 - Columns: cik, form, period_end, filed, available_from
-- Rows: 210,452
+- Rows: 272,054
 
 ### `periodic_filings_2001_2005.csv`
 
 - Source: SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date
-- Built on: 2026-11-30, with `uv run python -m fund.tools.qc_data build periodic_filings`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build periodic_filings`
 - Columns: cik, form, period_end, filed, available_from
-- Rows: 183,382
+- Rows: 268,123
 
 ### `periodic_filings_2006_2010.csv`
 
 - Source: SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date
-- Built on: 2026-11-30, with `uv run python -m fund.tools.qc_data build periodic_filings`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build periodic_filings`
 - Columns: cik, form, period_end, filed, available_from
-- Rows: 190,649
+- Rows: 232,741
 
 ### `periodic_filings_2011_2015.csv`
 
 - Source: SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date
-- Built on: 2026-11-30, with `uv run python -m fund.tools.qc_data build periodic_filings`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build periodic_filings`
 - Columns: cik, form, period_end, filed, available_from
 - Rows: 184,350
 
 ### `periodic_filings_2016_2020.csv`
 
 - Source: SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date
-- Built on: 2026-11-30, with `uv run python -m fund.tools.qc_data build periodic_filings`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build periodic_filings`
 - Columns: cik, form, period_end, filed, available_from
 - Rows: 144,996
 
 ### `periodic_filings_2021_2025.csv`
 
 - Source: SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date
-- Built on: 2026-11-30, with `uv run python -m fund.tools.qc_data build periodic_filings`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build periodic_filings`
 - Columns: cik, form, period_end, filed, available_from
 - Rows: 144,643
 
 ### `periodic_filings_2026_2030.csv`
 
 - Source: SEC EDGAR submissions (periodic reports: form, period end, filing date). Built by fund.data.edgar_history. available_from = the NYSE trading day after the filing date
-- Built on: 2026-11-30, with `uv run python -m fund.tools.qc_data build periodic_filings`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build periodic_filings`
 - Columns: cik, form, period_end, filed, available_from
-- Rows: 25,779
+- Rows: 25,792
 
 ### `revenue_overlap_sample.csv`
 
@@ -192,13 +192,13 @@ Sources:
 ### `sec_names.csv`
 
 - Source: SEC EDGAR quarterly form indexes: company name at the first filing that used it, by filing date
-- Built on: 2026-12-03, with `uv run python -m fund.tools.qc_data build sec_names.csv`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build sec_names.csv`
 - Columns: cik, from_date, name
 - Rows: 78,299
 
 ### `sic_history.csv`
 
 - Source: SEC EDGAR filing headers (<accession>.hdr.sgml, ASSIGNED-SIC). Built by fund.data.edgar_sic_history
-- Built on: 2026-11-30, with `uv run python -m fund.tools.qc_data build sic_history.csv`
+- Built on: 2026-12-06, with `uv run python -m fund.tools.qc_data build sic_history.csv`
 - Columns: cik, from_date, sic
-- Rows: 36,403
+- Rows: 42,551
