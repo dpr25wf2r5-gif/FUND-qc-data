@@ -120,10 +120,10 @@
   "sha256": "2b5b42026d4cb3e65d0d13b5cb9654bc1259550e749d7e546444cd531ca98dfa"
  },
  "edgar_fundamentals_2006_2010.csv": {
-  "built_on": "2026-12-05",
+  "built_on": "2026-12-07",
   "source": "SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history",
   "command": "uv run python -m fund.tools.qc_data build edgar_fundamentals",
-  "rows": 100089,
+  "rows": 100337,
   "columns": [
    "cik",
    "metric",
@@ -133,14 +133,14 @@
    "value",
    "available_from"
   ],
-  "bytes": 5682727,
-  "sha256": "14cb72f8e4568122208778c707f45fdeceff97fb91f717e697b6b1de71eeca74"
+  "bytes": 5697754,
+  "sha256": "93234eee9586c70d50d90ccc4eacbce00cea34bbb32d6f320c77a6d69f1bb345"
  },
  "edgar_fundamentals_2011_2015.csv": {
-  "built_on": "2026-12-05",
+  "built_on": "2026-12-07",
   "source": "SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history",
   "command": "uv run python -m fund.tools.qc_data build edgar_fundamentals",
-  "rows": 575636,
+  "rows": 576869,
   "columns": [
    "cik",
    "metric",
@@ -150,14 +150,14 @@
    "value",
    "available_from"
   ],
-  "bytes": 33687480,
-  "sha256": "775e3a47fd17edc57975e7a991638b61b49fc7c4d4c0380201806f716e6f1edc"
+  "bytes": 33763408,
+  "sha256": "928180beaee30eeb49c934f14600b308838cb5c93c47221d5ffc8684257a1a2a"
  },
  "edgar_fundamentals_2016_2020.csv": {
-  "built_on": "2026-12-05",
+  "built_on": "2026-12-07",
   "source": "SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history",
   "command": "uv run python -m fund.tools.qc_data build edgar_fundamentals",
-  "rows": 535389,
+  "rows": 535847,
   "columns": [
    "cik",
    "metric",
@@ -167,14 +167,14 @@
    "value",
    "available_from"
   ],
-  "bytes": 31046854,
-  "sha256": "e5a926cdcec7e664b2f0c241fcd7a9e6020787585562b71f072de5eea8d104b6"
+  "bytes": 31075943,
+  "sha256": "1af643211a8bcd7b4e447221d3e7105011a003eef25c9a1a518d129ba0ecdff1"
  },
  "edgar_fundamentals_2021_2025.csv": {
-  "built_on": "2026-12-05",
+  "built_on": "2026-12-07",
   "source": "SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history",
   "command": "uv run python -m fund.tools.qc_data build edgar_fundamentals",
-  "rows": 503444,
+  "rows": 503788,
   "columns": [
    "cik",
    "metric",
@@ -184,14 +184,14 @@
    "value",
    "available_from"
   ],
-  "bytes": 28612392,
-  "sha256": "01f293fae4e32b4ad1235eefee3840c5b874891449df187b2de1d1b99d7aa355"
+  "bytes": 28634479,
+  "sha256": "3e000460146b4410d3c07a0739fbd67de1aead78fab544e4d7c27230caada620"
  },
  "edgar_fundamentals_2026_2030.csv": {
-  "built_on": "2026-12-05",
+  "built_on": "2026-12-07",
   "source": "SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history",
   "command": "uv run python -m fund.tools.qc_data build edgar_fundamentals",
-  "rows": 60184,
+  "rows": 60232,
   "columns": [
    "cik",
    "metric",
@@ -201,8 +201,8 @@
    "value",
    "available_from"
   ],
-  "bytes": 3416442,
-  "sha256": "cd30b592254f9b11e17bdb8885d4035a6368867f276bb9ac7dadcc5bf8f69d08"
+  "bytes": 3419153,
+  "sha256": "d868471088d320dd6a897c86ea3a23476c51b83ec4c57174e830031852dee921"
  },
  "filer_history.csv": {
   "built_on": "2026-12-06",
