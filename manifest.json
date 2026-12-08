@@ -123,7 +123,7 @@
   "built_on": "2026-12-07",
   "source": "SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history",
   "command": "uv run python -m fund.tools.qc_data build edgar_fundamentals",
-  "rows": 98344,
+  "rows": 98351,
   "columns": [
    "cik",
    "metric",
@@ -133,14 +133,14 @@
    "value",
    "available_from"
   ],
-  "bytes": 5563735,
-  "sha256": "f476e0e1b85ef1dccda89c9c9e7a7aa4c3a0f16a79ac9d015c04c854115e2aee"
+  "bytes": 5564158,
+  "sha256": "8590156416817d3e73d327240caf10882742c33a8034d28d87324a50183ca79f"
  },
  "edgar_fundamentals_2011_2015.csv": {
   "built_on": "2026-12-07",
   "source": "SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history",
   "command": "uv run python -m fund.tools.qc_data build edgar_fundamentals",
-  "rows": 557049,
+  "rows": 557059,
   "columns": [
    "cik",
    "metric",
@@ -150,14 +150,14 @@
    "value",
    "available_from"
   ],
-  "bytes": 32393142,
-  "sha256": "ea5b57d39d2c71b62f0d1ba31b6b805a8e6d1ea3900c76312c0aebd8e5e0a346"
+  "bytes": 32393750,
+  "sha256": "bf1857b1510ce72e326f9321ccf52656320da71e2da6ba95c1c3ba76a5c4f998"
  },
  "edgar_fundamentals_2016_2020.csv": {
   "built_on": "2026-12-07",
   "source": "SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history",
   "command": "uv run python -m fund.tools.qc_data build edgar_fundamentals",
-  "rows": 519675,
+  "rows": 519676,
   "columns": [
    "cik",
    "metric",
@@ -167,8 +167,8 @@
    "value",
    "available_from"
   ],
-  "bytes": 29942905,
-  "sha256": "6b2ee76a8d01ef3c6f36066d8b1f4c0fe7200a450528b601f894b57b1ba7d7fc"
+  "bytes": 29942965,
+  "sha256": "8335c22f01b5f2a9db8ec47bcceb57134e50110ec636a03d7c09bc57de2257c6"
  },
  "edgar_fundamentals_2021_2025.csv": {
   "built_on": "2026-12-07",
@@ -185,7 +185,7 @@
    "available_from"
   ],
   "bytes": 27938450,
-  "sha256": "dc7e0be6e334941886be3980e25166e7258e5f24b13bbc5017de2ce5f836b10b"
+  "sha256": "f730ee7550027c83792796dc0d8aa1269f3610a75a52cdef2b705dd8e9d0bfb5"
  },
  "edgar_fundamentals_2026_2030.csv": {
   "built_on": "2026-12-07",
