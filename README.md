@@ -75,35 +75,35 @@ Sources:
 - Source: SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history
 - Built on: 2026-12-07, with `uv run python -m fund.tools.qc_data build edgar_fundamentals`
 - Columns: cik, metric, concept_rank, period_start, period_end, value, available_from
-- Rows: 97,759
+- Rows: 98,344
 
 ### `edgar_fundamentals_2011_2015.csv`
 
 - Source: SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history
 - Built on: 2026-12-07, with `uv run python -m fund.tools.qc_data build edgar_fundamentals`
 - Columns: cik, metric, concept_rank, period_start, period_end, value, available_from
-- Rows: 549,880
+- Rows: 557,049
 
 ### `edgar_fundamentals_2016_2020.csv`
 
 - Source: SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history
 - Built on: 2026-12-07, with `uv run python -m fund.tools.qc_data build edgar_fundamentals`
 - Columns: cik, metric, concept_rank, period_start, period_end, value, available_from
-- Rows: 512,911
+- Rows: 519,675
 
 ### `edgar_fundamentals_2021_2025.csv`
 
 - Source: SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history
 - Built on: 2026-12-07, with `uv run python -m fund.tools.qc_data build edgar_fundamentals`
 - Columns: cik, metric, concept_rank, period_start, period_end, value, available_from
-- Rows: 489,884
+- Rows: 493,738
 
 ### `edgar_fundamentals_2026_2030.csv`
 
 - Source: SEC EDGAR companyfacts (and XBRL instance files), parsed as in fund.data.fundamentals from 2009: single quarters of revenue and operating cash flow, and cash. One row per value version, with available_from. Built by fund.data.edgar_facts_history
 - Built on: 2026-12-07, with `uv run python -m fund.tools.qc_data build edgar_fundamentals`
 - Columns: cik, metric, concept_rank, period_start, period_end, value, available_from
-- Rows: 60,211
+- Rows: 60,212
 
 ### `filer_history.csv`
 
